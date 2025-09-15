@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Government Yojana Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Government Yojana Finder</h1>
+        <p>Find out which government schemes are applicable to you.</p>
+    </header>
+    <main>
+        <form id="yojana-form">
+            <div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" required min="0" max="150">
+            </div>
+            <div class="form-group">
+                <label for="income">Annual Income (INR):</label>
+                <input type="number" id="income" name="income" required min="0">
+            </div>
+            <div class="form-group">
+                <label for="employment">Employment Status:</label>
+                <select id="employment" name="employment" required>
+                    <option value="">Select</option>
+                    <option value="employed">Employed</option>
+                    <option value="unemployed">Unemployed</option>
+                    <option value="self-employed">Self-Employed</option>
+                    <option value="student">Student</option>
+                    <option value="retired">Retired</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="female">female</option>
+                    <option value="male">Male</option>
+                    <option value="widow">widow</option>
+                
+                    <option value="other">Other</option>
+                    <option value="prefer-not-to-say">Prefer not to say</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="location">Location (State/Region):</label>
+                <input type="text" id="location" name="location" required>
+            </div>
+            <button type="submit">Find Applicable Yojanas</button>
+        </form>
+        <section id="results">
+            <!-- Applicable Yojanas will be displayed here -->
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Government Yojana Finder</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
